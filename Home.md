@@ -1,1 +1,1 @@
-Welcome to the SWE573-DBA wiki!
+Welcome to the SWE573-DBA wiki. This wiki will be filled with information and notes relating to the development of the project. New pages will be added in response to assignments and important developments or features.
