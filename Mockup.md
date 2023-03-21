@@ -5,6 +5,6 @@ These are visual mockups created for the webpage. They are subject to change and
 ### Account Settings
 ![Account Screen Mockup](https://github.com/dbaslan/SWE573-DBA/blob/main/UserScreen.png)
 ### Story
-![Story Screen Mockup](https://github.com/dbaslan/SWE573-DBA/blob/main/StoryScreen.png)
+![Story Screen Mockup](https://github.com/dbaslan/SWE573-DBA/blob/main/StoryScreen2.png)
 ### Advanced Search
 ![Search Screen Mockup](https://github.com/dbaslan/SWE573-DBA/blob/main/SearchScreen.png)
