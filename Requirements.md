@@ -1,4 +1,4 @@
-### Functional Requirements
+### Functional Requirements (prefix F)
 1. The system shall be available through web browsers.
 2. The system shall allow users to create accounts with an email address and a password.
 2. The system shall allow users to update their account information.
@@ -19,7 +19,7 @@
 12. The system shall have a search functionality.
 13. The system shall filter searches by tags, date and location.
 
-### Non-Functional Requirements
+### Non-Functional Requirements (prefix NF)
 1. The system shall have at least 99% uptime.
 2. The system shall be available in English.
 3. The system shall have a dark and a light theme.
