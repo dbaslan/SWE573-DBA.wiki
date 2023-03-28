@@ -13,6 +13,8 @@ This issue does **not** need to be addressed. It might be a user suggestion.
 This issue is not related to code. It might be related to design, preparation, or other assigned tasks.
 ### **Django**
 This issue is related to the Django framework.
+### **Security**
+This issue is related to security and encryption.
 
 ## **TBA**
 More custom labels will be added as the need arises during development.
