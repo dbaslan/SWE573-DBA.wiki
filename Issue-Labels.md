@@ -15,6 +15,8 @@ This issue is not related to code. It might be related to design, preparation, o
 This issue is related to the Django framework.
 ### **Security**
 This issue is related to security and encryption.
+### **Front-end**
+This issue is related to the webpage front-end, probably an HTML or CSS issue.
 
 ## **TBA**
 More custom labels will be added as the need arises during development.
