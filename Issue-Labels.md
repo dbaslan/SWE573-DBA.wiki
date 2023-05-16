@@ -17,6 +17,10 @@ This issue is related to the Django framework.
 This issue is related to security and encryption.
 ### **Front-end**
 This issue is related to the webpage front-end, probably an HTML or CSS issue.
+### **Testing**
+This issue is related to writing and implementing tests.
+### **Deployment**
+This issue is related to containerizing the web app and deploying it online.
 
 ## **TBA**
 More custom labels will be added as the need arises during development.
