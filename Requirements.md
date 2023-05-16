@@ -1,6 +1,6 @@
 ### Functional Requirements (prefix F)
 1. The system shall be available through web browsers.
-2. The system shall allow users to create accounts with an email address and a password.
+2. The system shall allow users to create accounts with a username and a password.
 2. The system shall allow users to update their account information.
 2. The system shall allow users to upload a profile picture.
 3. The system shall allow users to delete their accounts.
@@ -12,8 +12,6 @@
 6. The system shall allow users to delete their posts.
 7. The system shall allow users to edit their posts.
 8. The system shall allow users to upload images.
-9. The system shall allow users to upload videos.
-10. The system shall allow users to upload audio recordings.
 10. The system shall tag posts with date and time.
 10. The system shall sort posts by user, tags, date, and location.
 12. The system shall have a search functionality.
