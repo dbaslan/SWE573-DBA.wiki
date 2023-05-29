@@ -1,3 +1,3 @@
 - [Project Report](https://github.com/dbaslan/SWE573-DBA/blob/main/Deliverables/Swe573%20Spring%202023%20-%20Final%20Project%20-%20Deniz%20Aslan.pdf)
-- [Project demonstration video](https://www.youtube.com/watch?v=1D7Zl-Pu6W0)
+- [Project Demonstration Video](https://www.youtube.com/watch?v=NN4gJzjQghA)
 - [Tests](https://github.com/dbaslan/SWE573-DBA/blob/main/MemoShare/MemoShare/tests.py)
