@@ -1,3 +1,4 @@
 - [Project Report](https://github.com/dbaslan/SWE573-DBA/blob/main/Deliverables/Swe573%20Spring%202023%20-%20Final%20Project%20-%20Deniz%20Aslan.pdf)
 - [Project Demonstration Video](https://www.youtube.com/watch?v=NN4gJzjQghA)
 - [Tests](https://github.com/dbaslan/SWE573-DBA/blob/main/MemoShare/MemoShare/tests.py)
+- [Deployed Webpage](http://ec2-13-51-177-69.eu-north-1.compute.amazonaws.com/) (HTTPS may not load, HTTP works fine)
